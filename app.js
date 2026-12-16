@@ -81,7 +81,10 @@
 
       /* hero parallax */
       if (y < vh * 1.2) {
-        if (heroArt) heroArt.style.transform = 'translate3d(0,' + (y * 0.10).toFixed(2) + 'px,0)';
+        if (heroArt) {
+          var hp = Math.min(1, y / (vh * 0.9));
+          heroArt.style.transform = 'translate3d(0,' + (y * 0.10).toFixed(2) + 'px,0) rotateX(' + (hp * 6).toFixed(2) + 'deg) rotateY(' + (hp * 10 * rtl()).toFixed(2) + 'deg)';
+        }
         if (heroCopy) heroCopy.style.transform = 'translate3d(0,' + (y * 0.035).toFixed(2) + 'px,0)';
       }
 

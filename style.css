@@ -77,7 +77,7 @@ html[lang=ar] .btn{font-family:var(--ar);letter-spacing:0;text-transform:none;fo
 html[data-theme=navy] .btn:hover{color:var(--navy)}
 .mail{direction:ltr;unicode-bidi:isolate;color:var(--fg);border-block-end:1px solid var(--line);min-height:var(--tap);display:inline-flex;align-items:center;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:none}
 .mail:hover{border-color:var(--accent)}
-.hero-art{display:flex;flex-direction:column;align-items:flex-start;gap:0;padding-inline-start:clamp(0px,3vw,40px)}
+.hero-art{display:flex;flex-direction:column;align-items:flex-start;gap:0;padding-inline-start:clamp(0px,3vw,40px);perspective:900px;transform-style:preserve-3d;will-change:transform}
 .hero-foot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:32px;margin-top:64px;padding-block:24px;border-block-start:1px solid var(--line)}
 .hf-cell{display:flex;flex-direction:column;gap:6px}
 .hf-k{color:var(--dim)}

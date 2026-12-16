@@ -166,8 +166,7 @@ footer{padding:24px var(--pad);border-top:1px solid var(--line2);display:flex;ju
 }
 @media (max-width:640px){
   .top{gap:10px;padding:12px 16px}
-  .brand-word{display:none}
-  .brand-mark{width:44px;height:27px}
+  .brand-word{font-size:11px;letter-spacing:.18em}
   nav{display:none}
   .lang{margin-inline-start:auto}
   .hero{min-height:auto;padding:96px 18px 70px}

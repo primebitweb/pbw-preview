@@ -3,209 +3,255 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Prime Bit Web | Ahmed Nabil — WordPress &amp; WooCommerce</title>
-<meta name="description" content="Ahmed Nabil is a solo WordPress and WooCommerce developer in El Mansoura, Egypt. Online stores, marketplaces and business sites for clients in Egypt and Saudi Arabia.">
-<meta name="theme-color" content="#020202">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23020202'/%3E%3Cpath d='M16 16C16 10 10 10 10 16s6 6 6 0 6-6 6 0-6 6-6 0' fill='none' stroke='%233AD7AF' stroke-width='2'/%3E%3C/svg%3E">
+<title>Prime Bit Web — Ahmed Nabil, web design &amp; WooCommerce</title>
+<meta name="description" content="Ahmed Nabil designs and builds online stores, marketplaces and business sites for clients in Egypt and Saudi Arabia. Independent, since 2021.">
+<meta name="theme-color" content="#F5F3EE">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2307101F'/%3E%3Cpath d='M16 16C16 10 10 10 10 16s6 6 6 0 6-6 6 0-6 6-6 0' fill='none' stroke='%233AD7AF' stroke-width='2.2'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/InstrumentSerif-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/InterTight-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/IBMPlexSansArabic-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script>
 (function(){var h=location.hash.replace('#',''),s=null;try{s=localStorage.getItem('lang')}catch(e){}
 var l=(h==='ar'||h==='en')?h:(s||((navigator.language||'').toLowerCase().indexOf('ar')===0?'ar':'en'));
-document.documentElement.lang=l;if(l==='ar')document.title='برايم بت ويب | أحمد نبيل — ووردبريس ووكومرس';
-document.documentElement.dir=l==='ar'?'rtl':'ltr';})();
+document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');document.documentElement.classList.add('js');
+if(l==='ar')document.title='برايم بت ويب — أحمد نبيل، تصميم وووكومرس';})();
 </script>
 </head>
 <body>
-
-<svg class="defs" aria-hidden="true" focusable="false">
-  <defs>
-    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#3AD7AF"/><stop offset=".55" stop-color="#1C56F6"/><stop offset="1" stop-color="#3AD7AF"/>
-    </linearGradient>
-  </defs>
-  <path id="lp" d="M100,60 C100,20 40,20 40,60 C40,100 100,100 100,60 C100,20 160,20 160,60 C160,100 100,100 100,60"/>
+<svg class="defs" aria-hidden="true"><defs>
+<linearGradient id="ig" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1C56F6"/><stop offset=".5" stop-color="#0A1A3C"/><stop offset="1" stop-color="#3AD7AF"/></linearGradient>
+</defs>
 </svg>
 
-<div class="rail" aria-hidden="true"><span class="rail-line"></span><span class="rail-bit"></span></div>
+<div class="spine" aria-hidden="true"><span class="spine-line"></span><span class="spine-dot"></span></div>
 
 <header class="top">
   <a class="brand" href="#top" aria-label="Prime Bit Web">
-    <span class="brand-word">PRIME<b>BIT</b>WEB</span>
+    <svg class="brand-loop" viewBox="38 14 144 92" aria-hidden="true"><path id="lpA" class="bl-track" d="M110 60C110 22 46 22 46 60s64 38 64 0 64-38 64 0-64 38-64 0"/><circle class="bl-bit" r="8"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#lpA"/></animateMotion></circle></svg>
+    <span class="brand-word">Prime<b>Bit</b>Web</span>
   </a>
-  <nav>
+  <nav class="nav">
     <a href="#work"><span class="en">Work</span><span class="ar">الأعمال</span></a>
     <a href="#services"><span class="en">Services</span><span class="ar">الخدمات</span></a>
     <a href="#about"><span class="en">About</span><span class="ar">نبذة</span></a>
     <a href="#contact"><span class="en">Contact</span><span class="ar">تواصل</span></a>
   </nav>
-  <button class="lang" id="lang" type="button" aria-label="Switch language / تغيير اللغة"><span class="en">عربي</span><span class="ar">EN</span></button>
+  <div class="top-end">
+    <span class="avail mono"><i></i><span class="en">Available for 2026</span><span class="ar">متاح لمشاريع 2026</span></span>
+    <button class="lang mono" id="lang" type="button"><span class="en">عربي</span><span class="ar">EN</span></button>
+  </div>
 </header>
 
 <main id="top">
 
-<!-- 01 HERO -->
-<section class="hero" id="hero" data-sec="01">
-  <div class="hero-in">
-    <p class="kicker mono">
-      <span class="en">Ahmed Nabil · Solo WordPress &amp; WooCommerce developer · El Mansoura, Egypt</span>
-      <span class="ar">أحمد نبيل · مطوّر ووردبريس ووكومرس مستقل · المنصورة، مصر</span>
-    </p>
-    <h1>
-      <span class="en">I build online stores that <em>sell</em>, and fix the ones that don&rsquo;t.</span>
-      <span class="ar">أبني متاجر إلكترونية <em>تبيع</em> فعلًا، وأصلح المتاجر التي لا تبيع.</span>
-    </h1>
-    <p class="lede">
-      <span class="en">Since 2021 I have been building WooCommerce stores, marketplaces and business sites for clients in Egypt and Saudi Arabia. You deal with me directly, from the first message to launch and after.</span>
-      <span class="ar">أكثر من أربع سنوات في بناء متاجر ووكومرس وأسواق إلكترونية ومواقع شركات لعملاء في مصر والسعودية. تتعامل معي مباشرة، من أول رسالة حتى الإطلاق وما بعده.</span>
-    </p>
-    <div class="cta">
-      <a class="btn" href="https://wa.me/message/PD2EGTEF56XOP1" target="_blank" rel="noopener"><span class="en">Message me on WhatsApp</span><span class="ar">راسلني على واتساب</span></a>
-      <a class="btn ghost" href="mailto:primebitweb@gmail.com">primebitweb@gmail.com</a>
-    </div>
-    <dl class="facts">
-      <div><dt class="mono"><span class="en">Experience</span><span class="ar">الخبرة</span></dt><dd><span class="en">since 2021</span><span class="ar">من 2021</span></dd></div>
-      <div><dt class="mono"><span class="en">Live sites</span><span class="ar">مواقع شغّالة</span></dt><dd>9</dd></div>
-      <div><dt class="mono"><span class="en">Markets</span><span class="ar">الأسواق</span></dt><dd><span class="en">Egypt &amp; Saudi</span><span class="ar">مصر والسعودية</span></dd></div>
-      <div><dt class="mono"><span class="en">Languages</span><span class="ar">اللغات</span></dt><dd><span class="en">Arabic &amp; English</span><span class="ar">العربية والإنجليزية</span></dd></div>
-    </dl>
-  </div>
-
-  <div class="hero-scene" aria-hidden="true">
-    <canvas class="field" id="field"></canvas>
-    <div class="scene-3d">
-      <div class="loop-stack">
-        <svg viewBox="0 0 200 120" class="loop l1"><use href="#lp"/><use href="#lp" class="run"/></svg>
-        <svg viewBox="0 0 200 120" class="loop l2"><use href="#lp"/></svg>
-        <svg viewBox="0 0 200 120" class="loop l3"><use href="#lp"/></svg>
-        <svg viewBox="0 0 200 120" class="loop l4"><use href="#lp"/></svg>
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker mono rv"><span class="en">Independent web design &amp; build — El Mansoura, Egypt</span><span class="ar">تصميم وبناء مواقع مستقلة — المنصورة، مصر</span></p>
+      <h1 class="rv">
+        <span class="en">Websites that <em>earn</em> their keep.</span>
+        <span class="ar">مواقع <em>بتكسّب</em> اللي اتصرفت عليه.</span>
+      </h1>
+      <p class="lede rv">
+        <span class="en">I design and build online stores, marketplaces and business sites for clients in Egypt and Saudi Arabia. One person, from the first sketch to the last line of code.</span>
+        <span class="ar">بصمّم وبنى متاجر إلكترونية وماركت بليس ومواقع شركات لعملاء في مصر والسعودية. شخص واحد، من أول فكرة لآخر سطر كود.</span>
+      </p>
+      <div class="hero-cta rv">
+        <a class="btn btn-ink" href="https://wa.me/message/PD2EGTEF56XOP1" target="_blank" rel="noopener">
+          <span class="en">Start a project</span><span class="ar">ابدأ مشروع</span>
+        </a>
+        <a class="mail mono" href="mailto:primebitweb@gmail.com">primebitweb@gmail.com</a>
       </div>
     </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg class="big-loop" viewBox="38 14 144 92">
+        <path id="lpB" class="bl-big" d="M110 60C110 22 46 22 46 60s64 38 64 0 64-38 64 0-64 38-64 0"/>
+        <circle class="bl-bigbit" r="5"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#lpB"/></animateMotion></circle>
+      </svg>
+      <p class="art-note mono"><span class="en">One line, no end.</span><span class="ar">خط واحد، بلا نهاية.</span></p>
+    </div>
   </div>
-  <div class="scroll-cue mono"><span class="en">Scroll</span><span class="ar">انزل</span><i></i></div>
+  <div class="wrap hero-foot">
+    <div class="hf-cell"><span class="mono hf-k"><span class="en">Since</span><span class="ar">من</span></span><span class="hf-v">2021</span></div>
+    <div class="hf-cell"><span class="mono hf-k"><span class="en">Live sites</span><span class="ar">موقع شغّال</span></span><span class="hf-v">09</span></div>
+    <div class="hf-cell"><span class="mono hf-k"><span class="en">Designs delivered</span><span class="ar">تصميم مُنفّذ</span></span><span class="hf-v">250+</span></div>
+    <div class="hf-cell hf-scroll"><span class="mono"><span class="en">Scroll — selected work</span><span class="ar">انزل — أعمال مختارة</span></span><span class="arrow">↓</span></div>
+  </div>
 </section>
 
-<!-- marquee bridge -->
-<div class="band" aria-hidden="true">
-  <div class="band-track">
-    <span>BUILD SMART · GROW DIGITAL · <b>∞</b> · BUILD SMART · GROW DIGITAL · <b>∞</b> · BUILD SMART · GROW DIGITAL · <b>∞</b> · BUILD SMART · GROW DIGITAL · <b>∞</b> · </span>
-    <span>BUILD SMART · GROW DIGITAL · <b>∞</b> · BUILD SMART · GROW DIGITAL · <b>∞</b> · BUILD SMART · GROW DIGITAL · <b>∞</b> · BUILD SMART · GROW DIGITAL · <b>∞</b> · </span>
-  </div>
-</div>
-
-<!-- 02 WORK -->
-
-<!-- the idea -->
-<section class="idea" id="idea">
-  <p class="mono"><span class="en">The idea</span><span class="ar">الفكرة</span></p>
-  <p class="idea-line">
-    <span class="en">A bit is the smallest thing you can ship. <em>A loop is how it grows.</em></span>
-    <span class="ar">البت أصغر حاجة تقدر تطلقها. <em>والحلقة هي اللي بتكبّرها.</em></span>
-  </p>
-  <p class="idea-sub"><span class="en">One decision, one page, one store at a time — then the same loop again: build, measure, fix, grow. That is the whole method behind Prime Bit Web.</span><span class="ar">قرار واحد، صفحة واحدة، متجر واحد في كل مرة — وبعدها نفس الحلقة تتكرر: ابنِ، قِس، أصلح، انمُ. دي الطريقة كلها وراء Prime Bit Web.</span></p>
-</section>
-
-<div class="bridge" aria-hidden="true"><span></span></div>
-<section class="work" id="work" data-sec="02">
-  <div class="work-sticky">
-    <div class="work-head">
-      <p class="mono"><span class="en">Selected work · 360°</span><span class="ar">أعمال مختارة · ٣٦٠°</span></p>
-      <h2><span class="en">Nine real sites. <em>Keep scrolling, the ring turns.</em></span><span class="ar">تسعة مواقع حقيقية. <em>كمّل نزول، الحلقة بتلف.</em></span></h2>
+<!-- WORK -->
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="mono sec-k"><span class="en">01 — Selected work</span><span class="ar">٠١ — أعمال مختارة</span></span>
+      <h2><span class="en">Nine sites, still running.</span><span class="ar">تسعة مواقع، لسه شغّالة.</span></h2>
+      <p class="sec-note"><span class="en">Stores, clinics, law offices and factories. Every one built to be run by the client, not by me.</span><span class="ar">متاجر وعيادات ومكاتب محامين ومصانع. كل واحد مبني إن العميل يديره بنفسه، مش أنا.</span></p>
     </div>
 
-    <div class="ring-wrap">
-      <div class="ring" id="ring">
-        <figure class="card" style="--i:0"><img src="shots/edfapay.jpg" alt="EdfaPay payments company homepage"><span class="badge mono">01</span></figure>
-        <figure class="card" style="--i:1"><img src="shots/rozitana.jpg" alt="Rozitana flower and gift store homepage"><span class="badge mono">02</span></figure>
-        <figure class="card" style="--i:2"><img src="shots/hbr.jpg" alt="HBR Clinic homepage in Riyadh"><span class="badge mono">03</span></figure>
-        <figure class="card" style="--i:3"><img src="shots/younes.jpg" alt="Younes Stone marble and granite homepage"><span class="badge mono">04</span></figure>
-        <figure class="card" style="--i:4"><img src="shots/nehal.jpg" alt="Nehal Habib law office homepage in Mecca"><span class="badge mono">05</span></figure>
-        <figure class="card" style="--i:5"><img src="shots/kristy.jpg" alt="Kristy Mall store homepage"><span class="badge mono">06</span></figure>
-        <figure class="card" style="--i:6"><img src="shots/abusoliman.jpg" alt="Abu Soliman Stores home appliances homepage"><span class="badge mono">07</span></figure>
-        <figure class="card" style="--i:7"><img src="shots/afaaq.jpg" alt="Afaaq Store KSA kitchen equipment homepage"><span class="badge mono">08</span></figure>
-        <figure class="card" style="--i:8"><img src="shots/wasltec.jpg" alt="Wasltec corporate website homepage"><span class="badge mono">09</span></figure>
+    <article class="proj rv" data-i="01">
+      <div class="proj-media"><img src="shots/edfapay.jpg" alt="EdfaPay payments company website" loading="lazy"></div>
+      <div class="proj-body">
+        <span class="mono proj-idx">01</span>
+        <h3>EdfaPay</h3>
+        <p class="mono proj-meta"><span class="en">Fintech · Payments — 2025</span><span class="ar">مدفوعات وفنتك — 2025</span></p>
+        <p class="proj-text"><span class="en">Design work across the site, plus a custom ERPNext form that ties the marketing pages to the sales pipeline.</span><span class="ar">شغل تصميم على الموقع، مع فورم ERPNext مخصص يربط صفحات التسويق بخط البيع.</span></p>
       </div>
-    </div>
+    </article>
 
-    <div class="work-info">
-      <span class="hud mono" dir="ltr"><b class="hud-cur">01</b> / 09</span>
-      <div class="info-body">
-        <h3 class="info-name">EdfaPay</h3>
-        <p class="info-tag mono">Fintech · Payments</p>
-        <p class="info-desc">Design work across the site, and the contact form wired into the client&rsquo;s ERPNext system.</p>
+    <article class="proj alt rv" data-i="02">
+      <div class="proj-media"><img src="shots/rozitana.jpg" alt="Rozitana flowers and gifts store" loading="lazy"></div>
+      <div class="proj-body">
+        <span class="mono proj-idx">02</span>
+        <h3>Rozitana</h3>
+        <p class="mono proj-meta"><span class="en">Flowers &amp; gifts · Riyadh — 2024</span><span class="ar">ورد وهدايا · الرياض — 2024</span></p>
+        <p class="proj-text"><span class="en">A Dokan multi-vendor marketplace, a Flutter app for the couriers and several payment gateways on one catalogue.</span><span class="ar">ماركت بليس متعدد البائعين على Dokan، وتطبيق Flutter للمندوبين، وأكتر من بوابة دفع على كتالوج واحد.</span></p>
       </div>
+    </article>
+
+    <article class="proj rv" data-i="03">
+      <div class="proj-media"><img src="shots/hbr.jpg" alt="HBR Clinic website in Riyadh" loading="lazy"></div>
+      <div class="proj-body">
+        <span class="mono proj-idx">03</span>
+        <h3>HBR Clinic</h3>
+        <p class="mono proj-meta"><span class="en">Healthcare · Riyadh — 2024</span><span class="ar">رعاية صحية · الرياض — 2024</span></p>
+        <p class="proj-text"><span class="en">Full redesign and an online booking flow the clinic actually runs its day from.</span><span class="ar">ريديزاين كامل ونظام حجز أونلاين العيادة بتشتغل بيه يوميًا.</span></p>
+      </div>
+    </article>
+
+    <article class="proj alt rv" data-i="04">
+      <div class="proj-media"><img src="shots/younes.jpg" alt="Younes Stone marble and granite website" loading="lazy"></div>
+      <div class="proj-body">
+        <span class="mono proj-idx">04</span>
+        <h3>Younes Stone</h3>
+        <p class="mono proj-meta"><span class="en">Marble &amp; granite — 2024</span><span class="ar">رخام وجرانيت — 2024</span></p>
+        <p class="proj-text"><span class="en">Built from a bare hosting account: the WordPress install, the theme, and the whole Arabic site.</span><span class="ar">من استضافة فاضية: تنصيب ووردبريس، والقالب، والموقع العربي بالكامل.</span></p>
+      </div>
+    </article>
+
+    <article class="proj rv" data-i="05">
+      <div class="proj-media"><img src="shots/nehal.jpg" alt="Nehal Habib law office website in Makkah" loading="lazy"></div>
+      <div class="proj-body">
+        <span class="mono proj-idx">05</span>
+        <h3>Nehal Habib</h3>
+        <p class="mono proj-meta"><span class="en">Law office · Makkah — 2024</span><span class="ar">مكتب محاماة · مكة — 2024</span></p>
+        <p class="proj-text"><span class="en">Elementor build from scratch, followed by a spa operations site and a digital reporting platform for the same group.</span><span class="ar">بناء كامل على Elementor، وبعده موقع تشغيل سبا ومنصة تقارير رقمية لنفس المجموعة.</span></p>
+      </div>
+    </article>
+
+    <article class="proj alt rv" data-i="06">
+      <div class="proj-media"><img src="shots/kristy.jpg" alt="Kristy Mall store website" loading="lazy"></div>
+      <div class="proj-body">
+        <span class="mono proj-idx">06</span>
+        <h3>Kristy Mall</h3>
+        <p class="mono proj-meta"><span class="en">Retail · Saudi Arabia — 2023</span><span class="ar">تجزئة · السعودية — 2023</span></p>
+        <p class="proj-text"><span class="en">A Komrz store with 624 products, SAR pricing and Arabic-first navigation from the first screen.</span><span class="ar">متجر Komrz بـ624 منتج، أسعار بالريال، وتنقل عربي من أول شاشة.</span></p>
+      </div>
+    </article>
+
+    <article class="proj rv" data-i="07">
+      <div class="proj-media"><img src="shots/abusoliman.jpg" alt="Abu Soliman Stores home appliances website" loading="lazy"></div>
+      <div class="proj-body">
+        <span class="mono proj-idx">07</span>
+        <h3>Abu Soliman</h3>
+        <p class="mono proj-meta"><span class="en">Home appliances — 2023</span><span class="ar">أجهزة منزلية — 2023</span></p>
+        <p class="proj-text"><span class="en">249 products migrated and merchandised, with the category structure rebuilt around how people search.</span><span class="ar">249 منتج اتنقلوا واترتبوا، وهيكل الأقسام اتبنى من جديد حسب طريقة بحث الناس.</span></p>
+      </div>
+    </article>
+
+    <article class="proj alt rv" data-i="08">
+      <div class="proj-media"><img src="shots/afaaq.jpg" alt="Afaaq Store kitchen equipment website" loading="lazy"></div>
+      <div class="proj-body">
+        <span class="mono proj-idx">08</span>
+        <h3>Afaaq Store</h3>
+        <p class="mono proj-meta"><span class="en">Kitchen equipment · KSA — 2023</span><span class="ar">تجهيزات مطاعم · السعودية — 2023</span></p>
+        <p class="proj-text"><span class="en">Mobile-first storefront for contractors who price jobs from their phone, on site.</span><span class="ar">متجر موبايل أولًا للمقاولين اللي بيسعّروا الشغل من الموبايل في الموقع.</span></p>
+      </div>
+    </article>
+
+    <article class="proj rv" data-i="09">
+      <div class="proj-media"><img src="shots/wasltec.jpg" alt="Wasltec bilingual corporate website" loading="lazy"></div>
+      <div class="proj-body">
+        <span class="mono proj-idx">09</span>
+        <h3>Wasltec</h3>
+        <p class="mono proj-meta"><span class="en">Corporate · Bilingual — 2022</span><span class="ar">شركات · ثنائي اللغة — 2022</span></p>
+        <p class="proj-text"><span class="en">A bilingual corporate site with one shared component set so Arabic and English never drift apart.</span><span class="ar">موقع شركات ثنائي اللغة بمكوّنات مشتركة، فالنسختين العربي والإنجليزي ما يبعدوش عن بعض.</span></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="mono sec-k"><span class="en">02 — Services</span><span class="ar">٠٢ — الخدمات</span></span>
+      <h2><span class="en">What I take on.</span><span class="ar">اللي بشتغله.</span></h2>
     </div>
-
-    <p class="work-foot"><span class="en">Also delivered: a spa operations and consulting site in Saudi Arabia, and a digital reporting platform.</span><span class="ar">وأيضًا: موقع لشركة تشغيل واستشارات للسبا في السعودية، ومنصة رقمية للتقارير.</span></p>
-  </div>
-</section>
-
-<!-- 03 SERVICES -->
-<div class="bridge" aria-hidden="true"><span></span></div>
-<section class="services" id="services" data-sec="03">
-  <div class="sec-h">
-    <p class="mono"><span class="en">Services</span><span class="ar">الخدمات</span></p>
-    <h2><span class="en">What I can take off <em>your hands</em>.</span><span class="ar">ما يمكنني أن <em>أحمله عنك</em>.</span></h2>
-  </div>
-  <ol class="slist">
-    <li class="s-item"><span class="sn mono">01</span><h3><span class="en">E-commerce stores, from scratch</span><span class="ar">متاجر إلكترونية من الصفر</span></h3><p><span class="en">WooCommerce stores designed around how your customers buy.</span><span class="ar">متاجر ووكومرس مصممة على طريقة شراء عملائك.</span></p></li>
-    <li class="s-item"><span class="sn mono">02</span><h3><span class="en">Fixing slow stores and lost orders</span><span class="ar">إصلاح المتاجر البطيئة والطلبات الضائعة</span></h3><p><span class="en">Find what slows the store or drops orders, and fix it.</span><span class="ar">أحدد ما يبطئ المتجر أو يضيّع الطلبات، وأعالجه.</span></p></li>
-    <li class="s-item"><span class="sn mono">03</span><h3><span class="en">Multi-vendor marketplaces</span><span class="ar">أسواق متعددة البائعين</span></h3><p><span class="en">Many sellers, one platform, with commissions and payouts handled.</span><span class="ar">بائعون كثر على منصة واحدة، مع العمولات والتحويلات.</span></p></li>
-    <li class="s-item"><span class="sn mono">04</span><h3><span class="en">Corporate, clinic and law-office sites</span><span class="ar">مواقع شركات وعيادات ومكاتب محاماة</span></h3><p><span class="en">Sites that look as serious as the business behind them.</span><span class="ar">مواقع بقدر جدية النشاط الذي تمثله.</span></p></li>
-    <li class="s-item"><span class="sn mono">05</span><h3><span class="en">Payment and shipping integration</span><span class="ar">ربط الدفع والشحن</span></h3><p><span class="en">Local and international gateways and carriers, connected and tested.</span><span class="ar">بوابات دفع وشركات شحن محلية وعالمية، مربوطة ومجرَّبة.</span></p></li>
-    <li class="s-item"><span class="sn mono">06</span><h3><span class="en">Maintenance</span><span class="ar">الصيانة والمتابعة</span></h3><p><span class="en">Updates, backups and fixes, so the site keeps working after launch.</span><span class="ar">تحديثات ونسخ احتياطية وإصلاحات، ليبقى الموقع شغالًا بعد الإطلاق.</span></p></li>
-  </ol>
-</section>
-
-<!-- 04 ABOUT -->
-<div class="bridge" aria-hidden="true"><span></span></div>
-<section class="about" id="about" data-sec="04">
-  <div class="sec-h">
-    <p class="mono"><span class="en">About</span><span class="ar">نبذة</span></p>
-    <h2><span class="en">One developer. <em>One point of contact.</em></span><span class="ar">مطوّر واحد. <em>ومحاور واحد.</em></span></h2>
-  </div>
-  <div class="about-grid">
-    <div class="bio">
-      <p class="en">I&rsquo;m Ahmed Nabil, a WordPress and WooCommerce developer in El Mansoura, Egypt. Since 2021 I&rsquo;ve built online stores, marketplaces and business sites for clients in Egypt and Saudi Arabia, and more than 250 designs along the way.</p>
-      <p class="en">Prime Bit Web is just me. No hand-off between a salesperson, a manager and a developer. The person who listens to what your business needs is the one who builds it and keeps it running.</p>
-      <p class="en">I work in Arabic and English, and I care about the parts that decide whether a store earns: speed, a checkout that works, payments that go through, shipping set up right.</p>
-      <p class="ar">أنا أحمد نبيل، مطوّر ووردبريس ووكومرس من المنصورة في مصر. منذ ٢٠٢١ أبني متاجر إلكترونية وأسواقًا ومواقع شركات لعملاء في مصر والسعودية، وأكثر من ٢٥٠ تصميمًا في الطريق.</p>
-      <p class="ar">Prime Bit Web هو أنا وحدي. لا حلقات بين مندوب ومدير ومبرمج. من يسمع احتياج نشاطك هو نفسه من يبنيه ويتابعه بعد التشغيل.</p>
-      <p class="ar">أعمل بالعربية والإنجليزية، وأهتم بالتفاصيل التي تحدد إن كان المتجر سيربح: السرعة، وإتمام الطلب دون تعثّر، ونجاح الدفع، وضبط الشحن.</p>
-    </div>
-    <div class="nums">
-      <div><dd data-count="250">250</dd><dt class="mono"><span class="en">designs delivered</span><span class="ar">تصميمًا مُنفّذًا</span></dt></div>
-      <div><dd data-count="9">9</dd><dt class="mono"><span class="en">live sites in the ring</span><span class="ar">موقعًا شغّالًا في الحلقة</span></dt></div>
-      <div><dd data-count="2021">2021</dd><dt class="mono"><span class="en">building since</span><span class="ar">بدأت من</span></dt></div>
+    <div class="rows">
+      <a class="row rv" href="#contact"><span class="mono row-n">01</span><span class="row-t"><span class="en">WooCommerce stores</span><span class="ar">متاجر ووكومرس</span></span><span class="row-d"><span class="en">Catalogue, checkout, shipping and payment gateways, built to be run by you.</span><span class="ar">الكتالوج والدفع والشحن وبوابات الدفع، مبني إنك تديره بنفسك.</span></span><span class="row-a">↗</span></a>
+      <a class="row rv" href="#contact"><span class="mono row-n">02</span><span class="row-t"><span class="en">Marketplaces</span><span class="ar">ماركت بليس</span></span><span class="row-d"><span class="en">Multi-vendor catalogues, vendor dashboards and commission logic.</span><span class="ar">كتالوجات متعددة البائعين ولوحات تحكم ونظام عمولات.</span></span><span class="row-a">↗</span></a>
+      <a class="row rv" href="#contact"><span class="mono row-n">03</span><span class="row-t"><span class="en">Business sites</span><span class="ar">مواقع شركات</span></span><span class="row-d"><span class="en">Clinics, law offices, factories: bilingual sites with booking and enquiry flows.</span><span class="ar">عيادات ومكاتب محامين ومصانع: مواقع ثنائية اللغة بحجز ونماذج تواصل.</span></span><span class="row-a">↗</span></a>
+      <a class="row rv" href="#contact"><span class="mono row-n">04</span><span class="row-t"><span class="en">Design &amp; rebuild</span><span class="ar">تصميم وإعادة بناء</span></span><span class="row-d"><span class="en">A slow site turned into a fast one, without losing its search history.</span><span class="ar">موقع بطيء يتحول لسريع، من غير ما يخسر ترتيبه في البحث.</span></span><span class="row-a">↗</span></a>
+      <a class="row rv" href="#contact"><span class="mono row-n">05</span><span class="row-t"><span class="en">Speed &amp; fixes</span><span class="ar">سرعة وإصلاحات</span></span><span class="row-d"><span class="en">Core Web Vitals, plugin conflicts, checkout bugs, hacked sites.</span><span class="ar">مؤشرات الأداء، تعارض الإضافات، مشاكل الدفع، والمواقع المخترقة.</span></span><span class="row-a">↗</span></a>
+      <a class="row rv" href="#contact"><span class="mono row-n">06</span><span class="row-t"><span class="en">Ongoing care</span><span class="ar">متابعة مستمرة</span></span><span class="row-d"><span class="en">Updates, backups and a monthly report, for clients who would rather not think about it.</span><span class="ar">تحديثات ونسخ احتياطية وتقرير شهري، للعملاء اللي يفضّلوا ما يفكروش فيها.</span></span><span class="row-a">↗</span></a>
     </div>
   </div>
-  <ul class="stack mono" aria-label="Stack">
-    <li>WordPress</li><li>WooCommerce</li><li>Elementor</li><li>Dokan</li><li>Figma</li><li>cPanel</li><li>ERPNext</li><li>Arabic &amp; RTL</li>
-  </ul>
 </section>
 
-<!-- 05 CONTACT -->
-<div class="bridge" aria-hidden="true"><span></span></div>
-<section class="contact" id="contact" data-sec="05">
-  <svg viewBox="0 0 200 120" class="big-loop" aria-hidden="true">
-    <path class="bl-track" d="M100,60 C100,20 40,20 40,60 C40,100 100,100 100,60 C100,20 160,20 160,60 C160,100 100,100 100,60"/>
-    <path class="bl-track run2" d="M100,60 C100,20 40,20 40,60 C40,100 100,100 100,60 C100,20 160,20 160,60 C160,100 100,100 100,60"/>
-  </svg>
-  <p class="mono"><span class="en">Contact</span><span class="ar">تواصل</span></p>
-  <h2><span class="en">Tell me what you need. <em>I&rsquo;ll reply myself.</em></span><span class="ar">احكِ لي ما تحتاجه. <em>وسأرد عليك بنفسي.</em></span></h2>
-  <div class="cta big">
-    <a class="btn" href="https://wa.me/message/PD2EGTEF56XOP1" target="_blank" rel="noopener"><span class="en">Message me on WhatsApp</span><span class="ar">راسلني على واتساب</span></a>
-    <a class="btn ghost" href="mailto:primebitweb@gmail.com">primebitweb@gmail.com</a>
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-left rv">
+      <span class="mono sec-k"><span class="en">03 — About</span><span class="ar">٠٣ — نبذة</span></span>
+      <blockquote>
+        <span class="en">“A site is not finished when it looks good. It is finished when the owner can run it alone.”</span>
+        <span class="ar">«الموقع ما يخلصش لما شكله يحلو. يخلص لما صاحبه يقدر يديره لوحده.»</span>
+      </blockquote>
+    </div>
+    <div class="about-right rv">
+      <p>
+        <span class="en">I am Ahmed Nabil, a WordPress and WooCommerce developer in El Mansoura. Since 2021 I have designed and built stores, marketplaces and business sites for clients in Egypt and Saudi Arabia — more than 250 designs along the way, and nine sites still running today.</span>
+        <span class="ar">أنا أحمد نبيل، مطوّر ووردبريس ووكومرس في المنصورة. من 2021 بصمّم وبنى متاجر وماركت بليس ومواقع شركات لعملاء في مصر والسعودية — أكتر من 250 تصميم، وتسعة مواقع لسه شغّالة لحد النهارده.</span>
+      </p>
+      <p>
+        <span class="en">You deal with me directly: the same person who answers your first message writes the code. No account managers, no handover, no one to explain the project to twice.</span>
+        <span class="ar">بتتعامل معايا مباشرة: نفس الشخص اللي بيرد على أول رسالة هو اللي بيكتب الكود. لا مديري حسابات ولا تسليم بين أطراف ولا حد تشرح له المشروع مرتين.</span>
+      </p>
+      <ul class="about-facts mono">
+        <li><span class="en">Egypt &amp; Saudi Arabia</span><span class="ar">مصر والسعودية</span></li>
+        <li><span class="en">Arabic &amp; English</span><span class="ar">عربي وإنجليزي</span></li>
+        <li><span class="en">WooCommerce · Elementor · ERPNext</span><span class="ar">ووكومرس · إليمنتور · ERPNext</span></li>
+      </ul>
+    </div>
   </div>
-  <p class="small mono"><span class="en">Pricing depends on the project and is discussed directly.</span><span class="ar">التسعير يختلف حسب المشروع، ونتناقش فيه مباشرة.</span></p>
 </section>
-</main>
 
-<footer>
-  <span class="mono"><bdi dir="ltr">© 2026 Prime Bit Web · Ahmed Nabil</bdi> · <span class="en">El Mansoura, Egypt</span><span class="ar">المنصورة، مصر</span></span>
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <span class="mono sec-k rv"><span class="en">04 — Contact</span><span class="ar">٠٤ — تواصل</span></span>
+    <h2 class="rv">
+      <span class="en">Tell me what the site has to do.</span>
+      <span class="ar">قوللي الموقع لازم يعمل إيه.</span>
+    </h2>
+    <p class="contact-sub rv"><span class="en">A short message is enough. I answer myself, usually the same day.</span><span class="ar">رسالة قصيرة تكفي. أنا اللي برد، غالبًا نفس اليوم.</span></p>
+    <div class="contact-links rv">
+      <a class="btn btn-mint" href="https://wa.me/message/PD2EGTEF56XOP1" target="_blank" rel="noopener"><span class="en">Message on WhatsApp</span><span class="ar">كلمني على واتساب</span></a>
+      <a class="mail-big" href="mailto:primebitweb@gmail.com">primebitweb@gmail.com</a>
+    </div>
+    <svg class="close-loop" viewBox="38 14 144 92" aria-hidden="true"><path id="lpC" class="cl-track" d="M110 60C110 22 46 22 46 60s64 38 64 0 64-38 64 0-64 38-64 0"/><circle class="cl-bit" r="5"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#lpC"/></animateMotion></circle></svg>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="mono">© 2026 Prime Bit Web</span>
+    <span class="mono"><span class="en">El Mansoura, Egypt</span><span class="ar">المنصورة، مصر</span></span>
+    <span class="mono"><span class="en">Design &amp; build: Ahmed Nabil</span><span class="ar">تصميم وبناء: أحمد نبيل</span></span>
+  </div>
 </footer>
-
+</main>
 <script src="app.js"></script>
 </body>
 </html>

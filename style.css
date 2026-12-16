@@ -229,3 +229,13 @@ html[lang=ar] .stage-meta{font-family:var(--ar);letter-spacing:0;text-transform:
   .device.desk,.device.phone,.stage-wrap{transform:none !important}
   .proj-media{transform:none !important}
 }
+
+/* FAQ */
+.faq{padding-block:var(--sec);border-block-start:1px solid var(--line)}
+.faq-list{margin:0;display:grid}
+.faq-item{border-block-start:1px solid var(--line);padding-block:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:40px;align-items:start}
+.faq-item dt,.faq-item dd{margin:0}
+.faq-item h3{margin:0;font-size:clamp(16px,1.7vw,21px);font-weight:600;letter-spacing:-.01em;line-height:1.25}
+.faq-item p{margin:0;color:var(--dim);max-width:56ch}
+.rows h3{margin:0;font-size:inherit;font-weight:inherit;letter-spacing:inherit}
+@media (max-width:700px){.faq-item{grid-template-columns:1fr;gap:8px}}

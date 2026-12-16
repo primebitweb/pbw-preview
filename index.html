@@ -3,18 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Prime Bit Web — Ahmed Nabil, web design &amp; WooCommerce</title>
-<meta name="description" content="Ahmed Nabil designs and builds online stores, marketplaces and business sites for clients in Egypt and Saudi Arabia. Independent, since 2021.">
+<title>تصميم متاجر ووكومرس في مصر والسعودية | برايم بت ويب</title>
+<meta name="description" content="تصميم وبناء متاجر ووكومرس ومواقع شركات لمصر والسعودية. شخص واحد من أول فكرة إلى آخر سطر كود، منذ 2021.">
 <meta name="theme-color" content="#F1F3F1">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
 <link rel="icon" type="image/png" sizes="512x512" href="img/favicon-512.png">
 <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon-180.png">
+<link rel="canonical" href="{{DOMAIN}}/">
+<link rel="alternate" hreflang="ar" href="{{DOMAIN}}/">
+<link rel="alternate" hreflang="en" href="{{DOMAIN}}/en/">
+<link rel="alternate" hreflang="x-default" href="{{DOMAIN}}/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Prime Bit Web">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="تصميم متاجر ووكومرس | برايم بت ويب">
+<meta property="og:description" content="متاجر ومواقع شركات لمصر والسعودية، بناها شخص واحد يتحدث معك بنفسه.">
+<meta property="og:url" content="{{DOMAIN}}/">
+<meta property="og:image" content="{{DOMAIN}}/img/og-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تصميم متاجر ووكومرس | برايم بت ويب">
+<meta name="twitter:description" content="متاجر ومواقع شركات لمصر والسعودية، بناها شخص واحد يتحدث معك بنفسه.">
+<meta name="twitter:image" content="{{DOMAIN}}/img/og-1200x630.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"ProfessionalService","@id":"{{DOMAIN}}/#business","name":"Prime Bit Web","alternateName":"برايم بت ويب","description":"WooCommerce and WordPress design and build for stores and companies in Egypt and Saudi Arabia.","founder":{"@id":"{{DOMAIN}}/#ahmed"},"areaServed":[{"@type":"Country","name":"Egypt"},{"@type":"Country","name":"Saudi Arabia"}],"email":"primebitweb@gmail.com","url":"{{DOMAIN}}/","sameAs":["https://wa.me/message/PD2EGTEF56XOP1"],"knowsLanguage":["ar","en"]},
+{"@type":"Person","@id":"{{DOMAIN}}/#ahmed","name":"Ahmed Nabil","jobTitle":"Web designer and developer","worksFor":{"@id":"{{DOMAIN}}/#business"},"address":{"@type":"PostalAddress","addressLocality":"El Mansoura","addressCountry":"EG"}},
+{"@type":"Service","name":"WooCommerce store design","provider":{"@id":"{{DOMAIN}}/#business"},"areaServed":["Egypt","Saudi Arabia"],"serviceType":"Ecommerce website development"},
+{"@type":"Service","name":"Company website design","provider":{"@id":"{{DOMAIN}}/#business"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"كم يستغرق بناء متجر ووكومرس؟","acceptedAnswer":{"@type":"Answer","text":"من ثلاثة إلى ستة أسابيع لمتجر عادي، وأطول إن كان فيه ربط أنظمة أو أكثر من لغة."}},
+{"@type":"Question","name":"كيف يتحدد السعر؟","acceptedAnswer":{"@type":"Answer","text":"بعدد المنتجات، وطرق الدفع والشحن، واللغات، وربط الأنظمة. أعطي رقمًا ثابتًا قبل البدء."}},
+{"@type":"Question","name":"هل أستطيع إدارة المتجر بنفسي؟","acceptedAnswer":{"@type":"Answer","text":"نعم. التسليم يشمل تدريبًا قصيرًا ولوحة مبنية لصاحب المتجر."}},
+{"@type":"Question","name":"هل تدعم المتجر بعد التسليم؟","acceptedAnswer":{"@type":"Answer","text":"نعم، صيانة شهرية اختيارية: تحديثات ونسخ احتياطي ومراقبة."}}]}
+]}
+</script>
 <link rel="stylesheet" href="style.css">
 <script>
 (function(){var h=location.hash.replace('#',''),s=null;try{s=localStorage.getItem('lang')}catch(e){}
-var l=(h==='ar'||h==='en')?h:(s||((navigator.language||'').toLowerCase().indexOf('ar')===0?'ar':'en'));
+var l=(h==='ar'||h==='en')?h:'ar';
 document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');document.documentElement.classList.add('js');var tm=null;try{tm=localStorage.getItem('theme')}catch(e){}document.documentElement.setAttribute('data-theme',tm==='navy'?'navy':'paper');
 if(l==='ar')document.title='برايم بت ويب — أحمد نبيل، تصميم وووكومرس';})();
 </script>
@@ -46,16 +77,16 @@ if(l==='ar')document.title='برايم بت ويب — أحمد نبيل، تص�
     <div class="hero-copy">
       <p class="kicker mono rv"><span class="en">Independent web design &amp; build — El Mansoura, Egypt</span><span class="ar">تصميم وبناء مواقع مستقلة — المنصورة، مصر</span></p>
       <h1 class="rv">
-        <span class="en">Websites that <em>earn</em> their keep.</span>
-        <span class="ar">مواقع <em>تكسب</em> ما أُنفق عليها.</span>
+        <span class="en">WooCommerce stores that <em>earn</em> their keep.</span>
+        <span class="ar">تصميم متاجر <em>ووكومرس</em> تكسب ما أُنفق عليها.</span>
       </h1>
       <p class="lede rv">
-        <span class="en">I design and build online stores, marketplaces and business sites for clients in Egypt and Saudi Arabia. One person, from the first sketch to the last line of code.</span>
-        <span class="ar">بصمّم وبنى متاجر إلكترونية وماركت بليس ومواقع شركات لعملاء في مصر والسعودية. شخص واحد، من أول فكرة لآخر سطر كود.</span>
+        <span class="en">I design and build WooCommerce stores and company sites for Egypt and Saudi Arabia. One person, from the first sketch to the last line of code, since 2021.</span>
+        <span class="ar">أبني متاجر ووكومرس ومواقع شركات لمصر والسعودية. شخص واحد من أول فكرة إلى آخر سطر كود، ومنذ 2021.</span>
       </p>
       <div class="hero-cta rv">
         <a class="btn btn-ink" href="https://wa.me/message/PD2EGTEF56XOP1" target="_blank" rel="noopener">
-          <span class="en">Start a project</span><span class="ar">ابدأ مشروع</span>
+          <span class="en">Start a project</span><span class="ar">ابدأ مشروعًا</span>
         </a>
         <a class="mail mono" dir="ltr" href="mailto:primebitweb@gmail.com">primebitweb@gmail.com</a>
       </div>
@@ -77,12 +108,12 @@ if(l==='ar')document.title='برايم بت ويب — أحمد نبيل، تص�
   <div class="wrap">
     <div class="sec-head rv">
       <span class="mono sec-k"><span class="en">01 — Selected work</span><span class="ar">٠١ — أعمال مختارة</span></span>
-      <h2><span class="en">Nine sites, still running.</span><span class="ar">تسعة مواقع، لسه شغّالة.</span></h2>
-      <p class="sec-note"><span class="en">Stores, clinics, law offices and factories. Every one built to be run by the client, not by me.</span><span class="ar">متاجر وعيادات ومكاتب محامين ومصانع. كل واحد مبني إن العميل يديره بنفسه، مش أنا.</span></p>
+      <h2><span class="en">Nine sites, still running.</span><span class="ar">تسعة مواقع، ولا واحد واقف.</span></h2>
+      <p class="sec-note"><span class="en">Stores, clinics, law offices and factories. Every one built to be run by the client, not by me.</span><span class="ar">متاجر وعيادات ومكاتب محامين ومصانع. كل موقع بُني ليديره العميل بنفسه، لا أنا.</span></p>
     </div>
 
     <article class="proj rv" data-i="01">
-      <div class="proj-media"><img src="shots/edfapay.jpg" alt="EdfaPay payments company website" loading="lazy"></div>
+      <div class="proj-media"><img src="shots/edfapay.jpg" alt="EdfaPay payments website design and build" loading="lazy"></div>
       <div class="proj-body">
         <span class="mono proj-idx">01</span>
         <h3>EdfaPay</h3>
@@ -92,7 +123,7 @@ if(l==='ar')document.title='برايم بت ويب — أحمد نبيل، تص�
     </article>
 
     <article class="proj alt rv" data-i="02">
-      <div class="proj-media"><img src="shots/rozitana.jpg" alt="Rozitana flowers and gifts store" loading="lazy"></div>
+      <div class="proj-media"><img src="shots/rozitana.jpg" alt="Rozitana flowers and gifts WooCommerce store" loading="lazy"></div>
       <div class="proj-body">
         <span class="mono proj-idx">02</span>
         <h3>Rozitana</h3>
@@ -102,7 +133,7 @@ if(l==='ar')document.title='برايم بت ويب — أحمد نبيل، تص�
     </article>
 
     <article class="proj rv" data-i="03">
-      <div class="proj-media"><img src="shots/hbr.jpg" alt="HBR Clinic website in Riyadh" loading="lazy"></div>
+      <div class="proj-media"><img src="shots/hbr.jpg" alt="HBR Clinic website in Riyadh with online booking" loading="lazy"></div>
       <div class="proj-body">
         <span class="mono proj-idx">03</span>
         <h3>HBR Clinic</h3>
@@ -189,15 +220,15 @@ if(l==='ar')document.title='برايم بت ويب — أحمد نبيل، تص�
   <div class="wrap">
     <div class="sec-head rv">
       <span class="mono sec-k"><span class="en">02 — Services</span><span class="ar">٠٢ — الخدمات</span></span>
-      <h2><span class="en">What I take on.</span><span class="ar">اللي بشتغله.</span></h2>
+      <h2><span class="en">What I do, in detail.</span><span class="ar">ما أقدمه، بالتفصيل.</span></h2>
     </div>
     <div class="rows">
-      <a class="row rv" href="#contact"><span class="mono row-n">01</span><span class="row-t"><span class="en">WooCommerce stores</span><span class="ar">متاجر ووكومرس</span></span><span class="row-d"><span class="en">Catalogue, checkout, shipping and payment gateways, built to be run by you.</span><span class="ar">الكتالوج والدفع والشحن وبوابات الدفع، مبني إنك تديره بنفسك.</span></span><span class="row-a">↗</span></a>
-      <a class="row rv" href="#contact"><span class="mono row-n">02</span><span class="row-t"><span class="en">Marketplaces</span><span class="ar">ماركت بليس</span></span><span class="row-d"><span class="en">Multi-vendor catalogues, vendor dashboards and commission logic.</span><span class="ar">كتالوجات متعددة البائعين ولوحات تحكم ونظام عمولات.</span></span><span class="row-a">↗</span></a>
-      <a class="row rv" href="#contact"><span class="mono row-n">03</span><span class="row-t"><span class="en">Business sites</span><span class="ar">مواقع شركات</span></span><span class="row-d"><span class="en">Clinics, law offices, factories: bilingual sites with booking and enquiry flows.</span><span class="ar">عيادات ومكاتب محامين ومصانع: مواقع ثنائية اللغة بحجز ونماذج تواصل.</span></span><span class="row-a">↗</span></a>
-      <a class="row rv" href="#contact"><span class="mono row-n">04</span><span class="row-t"><span class="en">Design &amp; rebuild</span><span class="ar">تصميم وإعادة بناء</span></span><span class="row-d"><span class="en">A slow site turned into a fast one, without losing its search history.</span><span class="ar">موقع بطيء يتحول لسريع، من غير ما يخسر ترتيبه في البحث.</span></span><span class="row-a">↗</span></a>
-      <a class="row rv" href="#contact"><span class="mono row-n">05</span><span class="row-t"><span class="en">Speed &amp; fixes</span><span class="ar">سرعة وإصلاحات</span></span><span class="row-d"><span class="en">Core Web Vitals, plugin conflicts, checkout bugs, hacked sites.</span><span class="ar">مؤشرات الأداء، تعارض الإضافات، مشاكل الدفع، والمواقع المخترقة.</span></span><span class="row-a">↗</span></a>
-      <a class="row rv" href="#contact"><span class="mono row-n">06</span><span class="row-t"><span class="en">Ongoing care</span><span class="ar">متابعة مستمرة</span></span><span class="row-d"><span class="en">Updates, backups and a monthly report, for clients who would rather not think about it.</span><span class="ar">تحديثات ونسخ احتياطية وتقرير شهري، للعملاء اللي يفضّلوا ما يفكروش فيها.</span></span><span class="row-a">↗</span></a>
+      <a class="row rv" href="#contact"><span class="mono row-n">01</span><h3 class="row-t"><span class="en">WooCommerce stores</span><span class="ar">متاجر ووكومرس</span></h3><span class="row-d"><span class="en">A full build on WooCommerce: catalogue, checkout, shipping and payment gateways, with a dashboard the owner runs without a developer.</span><span class="ar">بناء كامل على ووكومرس: كتالوج ودفع وشحن وبوابات دفع، مع لوحة يديرها صاحب المتجر دون مطور.</span></span><span class="row-a">↗</span></a>
+      <a class="row rv" href="#contact"><span class="mono row-n">02</span><h3 class="row-t"><span class="en">Marketplaces</span><span class="ar">ماركت بليس</span></h3><span class="row-d"><span class="en">Multi-vendor catalogues, vendor dashboards and commission logic.</span><span class="ar">كتالوجات متعددة البائعين ولوحات تحكم ونظام عمولات.</span></span><span class="row-a">↗</span></a>
+      <a class="row rv" href="#contact"><span class="mono row-n">03</span><h3 class="row-t"><span class="en">Company sites</span><span class="ar">مواقع الشركات</span></h3><span class="row-d"><span class="en">Clinics, law offices, factories: bilingual sites with booking and enquiry flows.</span><span class="ar">عيادات ومكاتب محامين ومصانع: مواقع ثنائية اللغة بحجز ونماذج تواصل.</span></span><span class="row-a">↗</span></a>
+      <a class="row rv" href="#contact"><span class="mono row-n">04</span><h3 class="row-t"><span class="en">Design &amp; rebuild</span><span class="ar">تصميم وإعادة بناء</span></h3><span class="row-d"><span class="en">A slow site turned into a fast one, without losing its search history.</span><span class="ar">موقع بطيء يتحول لسريع، من غير ما يخسر ترتيبه في البحث.</span></span><span class="row-a">↗</span></a>
+      <a class="row rv" href="#contact"><span class="mono row-n">05</span><h3 class="row-t"><span class="en">Speed &amp; fixes</span><span class="ar">السرعة والصيانة</span></h3><span class="row-d"><span class="en">Core Web Vitals, plugin conflicts, checkout bugs, hacked sites, and a monthly upkeep plan if you would rather not think about it.</span><span class="ar">تحسين Core Web Vitals، تعارض الإضافات، مشاكل الدفع، والمواقع المخترقة، مع خطة صيانة شهرية إن لم ترغب في متابعتها بنفسك.</span></span><span class="row-a">↗</span></a>
+      <a class="row rv" href="#contact"><span class="mono row-n">06</span><h3 class="row-t"><span class="en">Ongoing care</span><span class="ar">متابعة مستمرة</span></h3><span class="row-d"><span class="en">Updates, backups and a monthly report, for clients who would rather not think about it.</span><span class="ar">تحديثات ونسخ احتياطية وتقرير شهري، للعملاء اللي يفضّلوا ما يفكروش فيها.</span></span><span class="row-a">↗</span></a>
     </div>
   </div>
 </section>
@@ -214,12 +245,12 @@ if(l==='ar')document.title='برايم بت ويب — أحمد نبيل، تص�
     </div>
     <div class="about-right rv">
       <p>
-        <span class="en">I am Ahmed Nabil, a WordPress and WooCommerce developer in El Mansoura. Since 2021 I have designed and built stores, marketplaces and business sites for clients in Egypt and Saudi Arabia — more than 250 designs along the way, and nine sites still running today.</span>
-        <span class="ar">أنا أحمد نبيل، مطوّر ووردبريس ووكومرس في المنصورة. من 2021 بصمّم وبنى متاجر وماركت بليس ومواقع شركات لعملاء في مصر والسعودية — أكتر من 250 تصميم، وتسعة مواقع لسه شغّالة لحد النهارده.</span>
+        <span class="en">I am Ahmed Nabil, an independent WordPress and WooCommerce developer in El Mansoura. Since 2021 I have designed and built stores, marketplaces and company sites for clients in Egypt and Saudi Arabia: more than 250 designs, and nine sites still running today.</span>
+        <span class="ar">أنا أحمد نبيل، مطور ووردبريس ووكومرس مستقل في المنصورة. منذ 2021 أصمم وأبني متاجر وماركت بليس ومواقع شركات لعملاء في مصر والسعودية: أكثر من 250 تصميمًا، وتسعة مواقع تعمل حتى اليوم.</span>
       </p>
       <p>
         <span class="en">You deal with me directly: the same person who answers your first message writes the code. No account managers, no handover, no one to explain the project to twice.</span>
-        <span class="ar">بتتعامل معايا مباشرة: نفس الشخص اللي بيرد على أول رسالة هو اللي بيكتب الكود. لا مديري حسابات ولا تسليم بين أطراف ولا حد تشرح له المشروع مرتين.</span>
+        <span class="ar">تتعامل معي مباشرة: الشخص نفسه الذي يرد على أول رسالة هو من يكتب الكود. لا مديري حسابات، ولا تسليم بين أطراف، ولا أحد تشرح له المشروع مرتين.</span>
       </p>
       <ul class="about-facts mono">
         <li><span class="en">Egypt &amp; Saudi Arabia</span><span class="ar">مصر والسعودية</span></li>
@@ -230,17 +261,33 @@ if(l==='ar')document.title='برايم بت ويب — أحمد نبيل، تص�
   </div>
 </section>
 
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="mono sec-k"><span class="en">04 — FAQ</span><span class="ar">٠٤ — أسئلة</span></span>
+      <h2><span class="en">Questions that keep coming back.</span><span class="ar">أسئلة تتكرر.</span></h2>
+    </div>
+    <dl class="faq-list">
+      <div class="faq-item rv"><dt><h3><span class="en">How long does a WooCommerce store take?</span><span class="ar">كم يستغرق بناء متجر ووكومرس؟</span></h3></dt><dd><p><span class="en">Three to six weeks for a standard store, longer with integrations or a second language.</span><span class="ar">من ثلاثة إلى ستة أسابيع لمتجر عادي، وأطول إن كان فيه ربط أنظمة أو أكثر من لغة.</span></p></dd></div>
+      <div class="faq-item rv"><dt><h3><span class="en">How is the price set?</span><span class="ar">كيف يتحدد السعر؟</span></h3></dt><dd><p><span class="en">By product count, payment and shipping methods, languages, and any system integrations. I give a fixed number before starting.</span><span class="ar">بعدد المنتجات، وطرق الدفع والشحن، واللغات، وربط الأنظمة. أعطي رقمًا ثابتًا قبل البدء.</span></p></dd></div>
+      <div class="faq-item rv"><dt><h3><span class="en">Can I run the store myself?</span><span class="ar">هل أستطيع إدارة المتجر بنفسي؟</span></h3></dt><dd><p><span class="en">Yes. Handover includes a short training session and a dashboard built for the owner, not for a developer.</span><span class="ar">نعم. التسليم يشمل تدريبًا قصيرًا ولوحة مبنية لصاحب المتجر لا لمطور.</span></p></dd></div>
+      <div class="faq-item rv"><dt><h3><span class="en">Do you support the store after launch?</span><span class="ar">هل تدعم المتجر بعد التسليم؟</span></h3></dt><dd><p><span class="en">Yes, optional monthly upkeep: updates, backups and monitoring.</span><span class="ar">نعم، صيانة شهرية اختيارية: تحديثات ونسخ احتياطي ومراقبة.</span></p></dd></div>
+    </dl>
+  </div>
+</section>
+
 <!-- CONTACT -->
 <section class="contact" id="contact">
   <div class="wrap">
-    <span class="mono sec-k rv"><span class="en">04 — Contact</span><span class="ar">٠٤ — تواصل</span></span>
+    <span class="mono sec-k rv"><span class="en">05 — Contact</span><span class="ar">٠٥ — تواصل</span></span>
     <h2 class="rv">
       <span class="en">Tell me what the site has to do.</span>
-      <span class="ar">قوللي الموقع لازم يعمل إيه.</span>
+      <span class="ar">قل لي ماذا يحتاج الموقع أن يفعل.</span>
     </h2>
-    <p class="contact-sub rv"><span class="en">A short message is enough. I answer myself, usually the same day.</span><span class="ar">رسالة قصيرة تكفي. أنا اللي برد، غالبًا نفس اليوم.</span></p>
+    <p class="contact-sub rv"><span class="en">A short message is enough. I answer myself, usually the same day.</span><span class="ar">رسالة قصيرة تكفي. أنا من يرد، عادة في اليوم نفسه.</span></p>
     <div class="contact-links rv">
-      <a class="btn btn-mint" href="https://wa.me/message/PD2EGTEF56XOP1" target="_blank" rel="noopener"><span class="en">Message on WhatsApp</span><span class="ar">كلمني على واتساب</span></a>
+      <a class="btn btn-mint" href="https://wa.me/message/PD2EGTEF56XOP1" target="_blank" rel="noopener"><span class="en">Message on WhatsApp</span><span class="ar">تواصل على واتساب</span></a>
       <a class="mail-big" dir="ltr" href="mailto:primebitweb@gmail.com">primebitweb@gmail.com</a>
     </div>
     <div class="contact-lockup">

@@ -13,21 +13,20 @@
 <script>
 (function(){var h=location.hash.replace('#',''),s=null;try{s=localStorage.getItem('lang')}catch(e){}
 var l=(h==='ar'||h==='en')?h:(s||((navigator.language||'').toLowerCase().indexOf('ar')===0?'ar':'en'));
-document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');document.documentElement.classList.add('js');
+document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');document.documentElement.classList.add('js');var tm=null;try{tm=localStorage.getItem('theme')}catch(e){}document.documentElement.setAttribute('data-theme',tm==='navy'?'navy':'paper');
 if(l==='ar')document.title='برايم بت ويب — أحمد نبيل، تصميم وووكومرس';})();
 </script>
 </head>
 <body>
-<svg class="defs" aria-hidden="true"><defs>
-<linearGradient id="ig" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1C56F6"/><stop offset=".5" stop-color="#0A1A3C"/><stop offset="1" stop-color="#3AD7AF"/></linearGradient>
-</defs>
-</svg>
 
 <div class="spine" aria-hidden="true"><span class="spine-line"></span><span class="spine-dot"></span></div>
 
 <header class="top">
   <a class="brand" href="#top" aria-label="Prime Bit Web">
-    <svg class="brand-loop" viewBox="38 14 144 92" aria-hidden="true"><path id="lpA" class="bl-track" d="M110 60C110 22 46 22 46 60s64 38 64 0 64-38 64 0-64 38-64 0"/><circle class="bl-bit" r="8"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#lpA"/></animateMotion></circle></svg>
+    <svg class="brand-mark" viewBox="44 24 132 92" aria-hidden="true">
+        <path id="lp1" class="mk-loop" d="M110,70 C110,36 60,36 60,70 C60,104 110,104 110,70 C110,36 160,36 160,70 C160,104 110,104 110,70 Z"/>
+        <rect class="mk-bit" x="-13" y="-13" width="26" height="26"><animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#lp1"/></animateMotion></rect>
+      </svg>
     <span class="brand-word">Prime<b>Bit</b>Web</span>
   </a>
   <nav class="nav">
@@ -38,7 +37,8 @@ if(l==='ar')document.title='برايم بت ويب — أحمد نبيل، تص�
   </nav>
   <div class="top-end">
     <span class="avail mono"><i></i><span class="en">Available for 2026</span><span class="ar">متاح لمشاريع 2026</span></span>
-    <button class="lang mono" id="lang" type="button"><span class="en">عربي</span><span class="ar">EN</span></button>
+    <button class="tbtn mode" id="mode" type="button" aria-label="Switch theme"><span class="sw"></span><span id="mode-label">Navy</span></button>
+    <button class="tbtn lang" id="lang" type="button" aria-label="Switch language"><span class="en">عربي</span><span class="ar">EN</span></button>
   </div>
 </header>
 
@@ -65,9 +65,9 @@ if(l==='ar')document.title='برايم بت ويب — أحمد نبيل، تص�
       </div>
     </div>
     <div class="hero-art" aria-hidden="true">
-      <svg class="big-loop" viewBox="38 14 144 92">
-        <path id="lpB" class="bl-big" d="M110 60C110 22 46 22 46 60s64 38 64 0 64-38 64 0-64 38-64 0"/>
-        <circle class="bl-bigbit" r="5"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#lpB"/></animateMotion></circle>
+      <svg class="big-mark" viewBox="44 24 132 92" aria-hidden="true">
+        <path id="lp2" class="mk-loop" d="M110,70 C110,36 60,36 60,70 C60,104 110,104 110,70 C110,36 160,36 160,70 C160,104 110,104 110,70 Z"/>
+        <rect class="mk-bit" x="-13" y="-13" width="26" height="26"><animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#lp2"/></animateMotion></rect>
       </svg>
       <p class="art-note mono"><span class="en">One line, no end.</span><span class="ar">خط واحد، بلا نهاية.</span></p>
     </div>
@@ -240,7 +240,10 @@ if(l==='ar')document.title='برايم بت ويب — أحمد نبيل، تص�
       <a class="btn btn-mint" href="https://wa.me/message/PD2EGTEF56XOP1" target="_blank" rel="noopener"><span class="en">Message on WhatsApp</span><span class="ar">كلمني على واتساب</span></a>
       <a class="mail-big" href="mailto:primebitweb@gmail.com">primebitweb@gmail.com</a>
     </div>
-    <svg class="close-loop" viewBox="38 14 144 92" aria-hidden="true"><path id="lpC" class="cl-track" d="M110 60C110 22 46 22 46 60s64 38 64 0 64-38 64 0-64 38-64 0"/><circle class="cl-bit" r="5"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#lpC"/></animateMotion></circle></svg>
+    <svg class="close-mark" viewBox="44 24 132 92" aria-hidden="true">
+        <path id="lp3" class="mk-loop" d="M110,70 C110,36 60,36 60,70 C60,104 110,104 110,70 C110,36 160,36 160,70 C160,104 110,104 110,70 Z"/>
+        <rect class="mk-bit" x="-13" y="-13" width="26" height="26"><animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#lp3"/></animateMotion></rect>
+      </svg>
   </div>
 </section>
 
